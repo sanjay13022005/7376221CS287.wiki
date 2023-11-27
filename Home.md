@@ -37,7 +37,8 @@ post man connected with local host!!
 ![image](https://github.com/sanjay13022005/7376221CS287/assets/131228828/b365956a-9d76-46e5-9d54-c7e689fc9bc4)
 post man !!
 ![image](https://github.com/sanjay13022005/7376221CS287/assets/131228828/eab34dd4-4fda-42e9-838b-12c7d0185dcb)
-
+inserted database!!
+![image](https://github.com/sanjay13022005/7376221CS287/assets/131228828/d26d21b2-c8c2-403e-8066-3df0acdd7ae3)
 
 
 
