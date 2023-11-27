@@ -22,4 +22,8 @@ Create a db in mongodb!!
 insert db in mongodb!!
 ![image](https://github.com/sanjay13022005/7376221CS287/assets/131228828/5c4d8fc3-474d-4b84-b667-322b1e406b37)
 
+start Express server!!
+![image](https://github.com/sanjay13022005/7376221CS287/assets/131228828/189534f9-a9aa-4b09-8ef9-c985321932ef)
+
+
 
