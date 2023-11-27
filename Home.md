@@ -35,6 +35,8 @@ Download and install Postman!!
 ![image](https://github.com/sanjay13022005/7376221CS287/assets/131228828/c21bad68-a617-468e-8e30-a90faa640fa5)
 post man connected with local host!!
 ![image](https://github.com/sanjay13022005/7376221CS287/assets/131228828/b365956a-9d76-46e5-9d54-c7e689fc9bc4)
+post man !!
+![image](https://github.com/sanjay13022005/7376221CS287/assets/131228828/eab34dd4-4fda-42e9-838b-12c7d0185dcb)
 
 
 
