@@ -28,6 +28,9 @@ start Express server!!
 
 OUTPUT!!
 ![image](https://github.com/sanjay13022005/7376221CS287/assets/131228828/fba8c9bd-3df5-4e35-9ecc-477e4dd1587c)
+connected to database!!
+![image](https://github.com/sanjay13022005/7376221CS287/assets/131228828/0c707063-0b88-48de-b9a4-bec4cb94ad0e)
+
 
 
 
