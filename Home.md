@@ -15,8 +15,11 @@ Express js!!
 ![image](https://github.com/sanjay13022005/7376221CS287/assets/131228828/44987c47-798e-498c-a7e2-3722deb1a3f6)
 output!!
 ![image](https://github.com/sanjay13022005/7376221CS287/assets/131228828/303ca4ad-1e35-4455-8380-3a90abf4c0c6)
+Download Mongodb!!
 ![image](https://github.com/sanjay13022005/7376221CS287/assets/131228828/11e64849-6594-46da-bf43-edc1d4ee2540)
+Create a db in mongodb!!
 ![image](https://github.com/sanjay13022005/7376221CS287/assets/131228828/a9b6e6c2-bdae-4264-9221-52b0020d2907)
+insert db in mongodb!!
 ![image](https://github.com/sanjay13022005/7376221CS287/assets/131228828/5c4d8fc3-474d-4b84-b667-322b1e406b37)
 
 
