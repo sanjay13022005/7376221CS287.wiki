@@ -31,6 +31,8 @@ OUTPUT!!
 connected to database!!
 ![image](https://github.com/sanjay13022005/7376221CS287/assets/131228828/0c707063-0b88-48de-b9a4-bec4cb94ad0e)
 
+Download and install Postman!!
+![image](https://github.com/sanjay13022005/7376221CS287/assets/131228828/c21bad68-a617-468e-8e30-a90faa640fa5)
 
 
 
